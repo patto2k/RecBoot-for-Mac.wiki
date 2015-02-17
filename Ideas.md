@@ -1,3 +1,6 @@
-detect multiple devices and count and list them.  
-detect DFU devices.  
-list serial for recovery devices (SRNM).  
+enter / exit recovery via lib. SDMMobileDevice or libirecovery?
+shutdown / reboot / sleep via lib. SDMMobileDevice?
+detect multiple devices. count and list them.  
+populate a drop down list with detected devices. 
+detect DFU devices.  read serial if possible.  
+list serial for recovery devices (via SRNM).  
